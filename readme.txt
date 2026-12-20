@@ -1,8 +1,8 @@
 === {eac}Doojigger Readme Extension ===
 Plugin URI:         https://eacdoojigger.earthasylum.com/eacreadme/
 Author:             [EarthAsylum Consulting](https://www.earthasylum.com)
-Stable tag:         1.5.6
-Last Updated:       19-Dec-2026
+Stable tag:         1.5.7
+Last Updated:       20-Dec-2026
 Requires at least:  5.9
 Tested up to:       7.2
 Requires PHP:       8.2
@@ -323,6 +323,10 @@ You should receive a copy of the GNU General Public License along with this prog
 
 
 == Changelog ==
+
+= Version 1.5.7 – December 20, 2026 =
+
++	Fixed critical bug in parser when retrieving github profile.
 
 = Version 1.5.6 – December 19, 2026 =
 

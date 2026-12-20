@@ -8,8 +8,8 @@
 
 Plugin URI:         https://eacdoojigger.earthasylum.com/eacreadme/  
 Author:             [EarthAsylum Consulting](https://www.earthasylum.com)  
-Stable tag:         1.5.6  
-Last Updated:       19-Dec-2026  
+Stable tag:         1.5.7  
+Last Updated:       20-Dec-2026  
 Requires at least:  5.9  
 Tested up to:       7.2  
 Requires PHP:       8.2  
